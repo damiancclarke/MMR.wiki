@@ -1,5 +1,6 @@
 **Maternal Education and Maternal Mortality: Replication Code (Bhalotra and Clarke)**
 
+![MMR Education](https://github.com/damiancclarke/MMR/blob/master/Results/graphs/countries.png)
 
 1. <a href="#intro">Introduction to this wiki</a>
 1. <a href="#code">Code and data</a>
